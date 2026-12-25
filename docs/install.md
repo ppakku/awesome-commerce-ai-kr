@@ -26,20 +26,22 @@
 
 목록에서 "스킬"로 적힌 항목입니다. 마케팅 스킬 묶음, 윤문 스킬 등이 여기에 해당합니다.
 
-1. 스킬 레포에서 원하는 스킬 폴더(SKILL.md가 들어 있는 폴더)를 ZIP으로 내려받습니다.
-2. claude.ai의 Customize 메뉴에서 Skills로 가서 ZIP을 올립니다.
+1. 스킬 레포에서 원하는 스킬 폴더(SKILL.md가 들어 있는 폴더)를 ZIP으로 내려받습니다. ZIP 안 맨 위에 스킬 폴더 하나가 있어야 합니다. 이 레포 스킬은 [5분 따라하기](quickstart.md)에서 바로 올릴 수 있는 ZIP을 받을 수 있습니다.
+2. claude.ai의 Customize > Skills(화면에 따라 Plugins > Add > Upload plugin)에서 ZIP을 올립니다.
 3. 설정에서 코드 실행 기능이 켜져 있어야 스킬이 동작합니다.
 
 올리기 전에 SKILL.md를 한 번 열어 보세요. 모르는 주소에서 파일을 받거나 명령을 실행하라는 내용이 있으면 올리지 마세요.
 
 ## 4. 플러그인: Claude Code에서 한 번에 추가
 
-Claude Code를 쓴다면 플러그인 마켓을 추가해 여러 스킬을 한 번에 받을 수 있습니다.
+Claude Code를 쓴다면 플러그인 마켓을 추가해 여러 스킬을 한 번에 받을 수 있습니다. 예를 들어 이 레포에서 만든 스킬 6개는 아래 두 줄로 설치합니다.
 
 ```
-/plugin marketplace add <레포 주소>
-/plugin install <플러그인 이름>
+/plugin marketplace add ppakku/awesome-commerce-ai-kr
+/plugin install korea-commerce-skills@awesome-commerce-ai-kr
 ```
+
+다른 레포는 `/plugin marketplace add <깃허브 계정>/<레포 이름>` 뒤에 그 레포가 안내하는 플러그인 이름으로 설치합니다.
 
 ## 5. 로컬: 내 컴퓨터에 설치(개발 환경 필요)
 

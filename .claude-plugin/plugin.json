@@ -1,0 +1,9 @@
+{
+  "name": "korea-commerce-skills",
+  "version": "1.0.0",
+  "description": "한국 커머스 실무 스킬 6개: 광고 보고서 분석, 네이버 블로그 SEO, 상세페이지 카피, 주문과 문의 점검, 알림톡 발송 전 점검, 리뷰 분석. 모두 읽기 전용.",
+  "author": { "name": "Minsung Park", "url": "https://github.com/ppakku" },
+  "homepage": "https://github.com/ppakku/awesome-commerce-ai-kr",
+  "license": "MIT",
+  "keywords": ["korea", "ecommerce", "marketing", "skills"]
+}
