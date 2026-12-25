@@ -38,30 +38,35 @@
 화면에 따라 둘 중 하나입니다.
 
 - 왼쪽 메뉴에 **사용자 지정(Customize)** 이 있으면: **Customize > Skills** 에서 **+** 를 누르고 **Upload a skill** 을 고른 뒤 ZIP을 올립니다.
-- 왼쪽 메뉴에 **플러그인(Plugins)** 이 있으면: **Plugins** 에서 **Add**, **Upload plugin** 을 누른 뒤 ZIP을 올립니다.
+- 왼쪽 메뉴에 **Customize** 가 없고 **플러그인(Plugins)** 만 있으면: **Plugins** 에서 **Add**, **Upload plugin** 을 누른 뒤 ZIP을 올립니다. 공식 도움말에 적힌 경로이지만 이 레포에서 이 화면으로 올려 보지는 못했습니다. 올라가지 않으면 [이슈](https://github.com/ppakku/awesome-commerce-ai-kr/issues)로 알려 주세요.
 
 올린 스킬은 내 스킬 목록에 나타나고 켜진 상태가 됩니다. 꺼져 있으면 켜 주세요. 올린 스킬은 내가 공유하기 전까지 다른 사람에게 보이지 않습니다.
 
 ### 4단계: 예시 파일로 첫 결과 받기
 
-각 스킬 ZIP 안 `examples` 폴더에 가상의 예시 파일이 들어 있습니다. 레포의 스킬 폴더에서도 받을 수 있습니다. 새 대화를 열고 예시 파일을 올린 뒤 아래처럼 말해 보세요.
+예시 파일은 따로 받습니다. 2단계에서 받은 스킬 ZIP은 그대로 두세요.
+
+1. **[예시 파일 모음 ZIP](https://github.com/ppakku/awesome-commerce-ai-kr/releases/latest/download/korea-commerce-examples.zip)** 을 받아 압축을 풉니다. 스킬마다 폴더가 하나씩 있습니다. 표의 파일 이름을 클릭해 GitHub 화면 오른쪽 위 내려받기 버튼(Download raw file)으로 하나씩 받아도 됩니다.
+2. claude.ai에서 새 대화를 열고, 아래 표의 예시 파일을 대화창에 올린 뒤 "이렇게 말하기"를 그대로 붙여 넣습니다.
+
+카페24 상품 예시 파일은 카페24 실제 파일처럼 옛 한글 인코딩(EUC-KR)으로 저장했습니다. GitHub 화면에서는 글자가 깨져 보여도 정상이니 그대로 올리세요.
 
 | 스킬 | 올릴 예시 파일 | 이렇게 말하기 |
 |---|---|---|
 | 광고 보고서 분석 | [sample-naver-searchad.csv](../skills/korea-ad-report/examples/sample-naver-searchad.csv) | 네이버 검색광고 보고서야. 마진율은 35%, 브랜드 이름은 온새야. 어디서 광고비가 새는지 봐줘. |
-| 네이버 블로그 SEO | [sample-draft.txt](../skills/naver-blog-seo/examples/sample-draft.txt) | 이 블로그 초안 점검해줘. 대표 키워드는 원목 수납장이고 체험단 글이야. |
+| 네이버 블로그 SEO | [sample-draft.txt](../skills/naver-blog-seo/examples/sample-draft.txt) | 이 블로그 초안 점검해줘. 대표 키워드는 원목 수납장, 함께 볼 키워드는 거실 수납장과 수납장 조립이고, 제품을 받고 쓴 체험단 글이야. |
 | 한국형 상세페이지 카피 | [sample-input-summer-blanket.md](../skills/korea-detail-page/examples/sample-input-summer-blanket.md) | 이 상품 정보로 상세페이지 카피랑 글꼴 지정표 만들어줘. |
-| 주문, 상품, 문의 점검 | [주문](../skills/korea-store-ops/examples/sample-smartstore-orders.csv), [상품](../skills/korea-store-ops/examples/sample-cafe24-products.csv), [문의](../skills/korea-store-ops/examples/sample-inquiries.csv) | 오늘 처리할 주문이랑 문의 정리해줘. 기준일은 2026-12-24야. |
-| 알림톡 발송 전 점검 | [템플릿](../skills/kakao-alimtalk-check/examples/template-shipping.txt), [받는 사람](../skills/kakao-alimtalk-check/examples/recipients.csv), [수신거부](../skills/kakao-alimtalk-check/examples/optout.csv) | 승인받은 배송 안내 템플릿이야. 내일 오전 10시에 이 목록으로 보내려는데 점검해줘. |
+| 주문, 상품, 문의 점검 | [주문](../skills/korea-store-ops/examples/sample-smartstore-orders.csv), [상품](../skills/korea-store-ops/examples/sample-cafe24-products.csv), [문의](../skills/korea-store-ops/examples/sample-inquiries.csv) | 오늘 처리할 주문, 품절과 재고, 답변 안 된 문의 정리해줘. 기준일은 2026-12-24야. |
+| 알림톡 발송 전 점검 | [템플릿](../skills/kakao-alimtalk-check/examples/template-shipping.txt), [받는 사람](../skills/kakao-alimtalk-check/examples/recipients.csv), [수신거부](../skills/kakao-alimtalk-check/examples/optout.csv) | 승인받은 배송 안내 템플릿이야. 2026-12-26 오전 10시에 이 목록으로 보내려는데 점검해줘. |
 | 한국 리뷰 분석 | [sample-reviews.csv](../skills/korea-review-insight/examples/sample-reviews.csv) | 리뷰 파일이야. 불만 주제랑 옵션별 문제, 상세페이지에 쓸 칭찬 문구 정리해줘. |
 
-결과가 각 스킬 폴더의 `examples/sample-output.md`와 비슷하게 나오면 제대로 된 것입니다. 그다음부터는 내 쇼핑몰에서 내려받은 실제 파일을 올리면 됩니다.
+예시 파일 모음의 `sample-output.md`는 스킬 안 계산 스크립트가 낸 원래 결과입니다. Claude의 답은 이 숫자를 바탕으로 쉬운 말로 다시 정리하므로 모양은 달라도 **숫자가 같으면** 제대로 된 것입니다. 상세페이지 스킬은 `sample-detail-page.md`(카피와 글꼴 지정표)와 비교하세요. 그다음부터는 내 쇼핑몰에서 내려받은 실제 파일을 올리면 됩니다.
 
 ### 스킬이 안 불릴 때
 
 - 말 앞에 스킬 이름을 붙여 보세요. 예: "광고 보고서 분석 스킬로 이 파일 봐줘."
 - 스킬 목록에서 그 스킬이 켜져 있는지, 1단계 코드 실행이 켜져 있는지 확인하세요.
-- "파일 크기 한도를 넘었다"고 나오면 ZIP을 다시 받으세요. 압축을 풀었다 다시 묶으면 폴더 구조가 바뀌어 안 올라갈 수 있습니다.
+- 올리기가 실패하면 ZIP을 다시 받아 압축을 풀지 않은 그대로 올리세요. 압축을 풀었다 다시 묶으면 ZIP 안 폴더 구조가 바뀌어 올라가지 않을 수 있습니다.
 
 ## B. Claude Code에서 쓰기
 
@@ -72,9 +77,11 @@ Claude Code 입력창에 아래 두 줄을 차례로 넣습니다. 스킬 6개�
 /plugin install korea-commerce-skills@awesome-commerce-ai-kr
 ```
 
-설치 뒤 Claude Code를 다시 시작하고, 예시 파일이 있는 폴더에서 위 표의 "이렇게 말하기"를 그대로 써 보세요. 업데이트는 `/plugin marketplace update awesome-commerce-ai-kr`로 받습니다.
+첫 줄에서 오류가 나면 주소 전체를 넣어 보세요: `/plugin marketplace add https://github.com/ppakku/awesome-commerce-ai-kr.git`
 
-claude.ai에서 켠 스킬은 같은 계정으로 로그인한 Claude Code(2.1.273 이상)에도 따라옵니다. 둘 다 쓰면 한쪽에만 설치해도 됩니다.
+설치 뒤 `/exit`로 Claude Code를 끄고 다시 켭니다. 그다음 [예시 파일 모음 ZIP](https://github.com/ppakku/awesome-commerce-ai-kr/releases/latest/download/korea-commerce-examples.zip)을 받아 압축을 풀고, 스킬 폴더(예: `korea-ad-report`) 안에서 `claude`를 실행해 위 표의 "이렇게 말하기"를 그대로 써 보세요. 업데이트는 `/plugin marketplace update awesome-commerce-ai-kr`로 받습니다.
+
+공식 도움말에 따르면 claude.ai에서 켠 스킬은 같은 계정으로 로그인한 Claude Code(2.1.273 이상)에도 따라옵니다. 둘 다 쓰면 한쪽에만 설치해도 됩니다.
 
 ## 안심하고 써도 되는 이유
 
