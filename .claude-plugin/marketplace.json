@@ -1,0 +1,15 @@
+{
+  "name": "awesome-commerce-ai-kr",
+  "description": "한국 커머스 실무자(마케터, MD, CS, 운영, 대표)를 위한 읽기 전용 스킬 모음",
+  "owner": {
+    "name": "Minsung Park",
+    "url": "https://github.com/ppakku"
+  },
+  "plugins": [
+    {
+      "name": "korea-commerce-skills",
+      "source": "./",
+      "description": "한국 커머스 실무 스킬 6개(광고 보고서, 블로그 SEO, 상세페이지, 주문 문의, 알림톡 점검, 리뷰 분석). 읽기 전용."
+    }
+  ]
+}
